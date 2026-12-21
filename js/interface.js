@@ -15,6 +15,11 @@ Fliplet.Widget.generateInterface({
           condition, the last condition will overwrite the previous
           conditions.
         </p>
+        <p>
+          Hidden components are still sent to the user's device, so anyone
+          can find them in the screen's code. Don't use this container to keep
+          content private. To protect data, use data source security rules.
+        </p>
       </div>`
     },
     {
